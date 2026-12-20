@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -shared -flto=auto -Wl,--dependency-file=CMakeFiles/lychrel_s2.dir/link.d  -o /home/hadoop/Documentos/python_programs/lychrel/lychrel_s2.cpython-312-x86_64-linux-gnu.so CMakeFiles/lychrel_s2.dir/src/lychrel_s2.cpp.o

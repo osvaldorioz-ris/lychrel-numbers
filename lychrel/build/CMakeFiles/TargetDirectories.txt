@@ -1,0 +1,3 @@
+/home/hadoop/Documentos/python_programs/lychrel/build/CMakeFiles/lychrel_s2.dir
+/home/hadoop/Documentos/python_programs/lychrel/build/CMakeFiles/edit_cache.dir
+/home/hadoop/Documentos/python_programs/lychrel/build/CMakeFiles/rebuild_cache.dir
