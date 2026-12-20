@@ -51,3 +51,15 @@ Con `--pretrained`, los 15 tokens internos (dígitos, [CLS], [SEP], [MASK], [PAD
 - Si un palíndromo no cabe en 48 casillas, esa fila solo entrena la clase (la cabeza MLM la ignora). En muestras de 7 a 12 dígitos el más largo visto fue de ~35 dígitos.
 - A 12 dígitos cerca del 60% de los números son candidatos Lychrel (contra ~1% en 1..999,999), así que el baseline cambia mucho por longitud: mira `test_por_digitos` en el reporte.
 - Ser Lychrel es una propiedad "caótica": depende de toda la trayectoria. Espera buena exactitud en números de pocas iteraciones y mucho más baja en candidatos Lychrel de familias no vistas y en números largos. Mide siempre con el test por familias y el de 7 dígitos, no solo con la pérdida de entrenamiento.
+
+Nota: Tanto el modelo como dataset se comprimieron, en el caso del modelo (system1.pt) se subdividió en bloques de 80 megas con el comando 
+zip system1.zip  --out system1_div.zip -s 80m
+
+Para restaurar usar:
+zip -s 0 system1_div.zip --out system1.zip
+unzip system1.zip
+esto te entrega el system1.pt
+lo mismo para dataset:
+unzip dataset.zip
+
+
